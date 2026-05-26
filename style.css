@@ -65,8 +65,8 @@ nav.stuck {
   display: grid; grid-template-columns: 55% 45%;
 }
 .hero-text {
-  display: flex; flex-direction: column; justify-content: center;
-  padding: 6rem 5vw 4rem;
+  display: flex; flex-direction: column; justify-content: flex-start;
+  padding: 8rem 5vw 4rem;
 }
 .hero-h1 {
   font-family: var(--serif); font-size: clamp(2.6rem,4.5vw,4rem);
@@ -220,7 +220,8 @@ body.lp-desportiva #transformacao { background: var(--cinza); }
 }
 
 /* ── LANDING PAGES: HERO VARIANTS ── */
-body.lp .hero-text { padding-top: 2rem; }
+body.lp #hero { min-height: auto; }
+body.lp .hero-img img { position: absolute; top: 0; left: 0; object-position: center top; }
 
 body.lp-tensao .hero-img { background: var(--verde); }
 body.lp-tensao .hero-img img { opacity: 0.6; mix-blend-mode: luminosity; }
@@ -269,7 +270,7 @@ nav { padding: 1.4rem 5vw; transition: background 0.35s, box-shadow 0.35s; }
 .nav-cta:hover { background: var(--terra2); }
 
 #hero { background: var(--cream); }
-.hero-text { padding: 6rem 5vw 4rem; }
+.hero-text { padding: 8rem 5vw 4rem; }
 .hero-kicker { margin-bottom: 2rem; }
 .hero-img { background: var(--verde2); }
 .hero-img img { opacity: 0.65; mix-blend-mode: luminosity; }
