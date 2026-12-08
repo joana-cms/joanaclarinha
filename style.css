@@ -475,10 +475,8 @@ footer { padding:2rem 5vw; }
   #ritual { grid-template-columns:1fr; gap:3rem; }
 }
 
-@media(max-width:768px){
-  section { padding-top:4rem !important; padding-bottom:4rem !important; }
+/* ── FOOTER: espaço para o botão flutuante ── */
+footer { padding-right: 15rem; }
+@media(max-width:860px){
+  footer { padding-right: 5vw; padding-bottom: 5.5rem; }
 }
-/* ── FOOTER: legibilidade dos links e do texto ── */
-footer > span:not(.footer-brand) { color: var(--cream2); opacity: 0.75; }
-footer a { color: var(--cream2) !important; opacity: 0.75 !important; text-decoration: none; transition: opacity 0.2s; }
-footer a:hover { opacity: 1 !important; }
