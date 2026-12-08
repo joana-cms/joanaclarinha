@@ -475,8 +475,13 @@ footer { padding:2rem 5vw; }
   #ritual { grid-template-columns:1fr; gap:3rem; }
 }
 
-/* ── FOOTER: espaço para o botão flutuante ── */
-footer { padding-right: 15rem; }
+/* ── FOOTER ── */
+footer { justify-content: flex-start; gap: 2rem; padding-right: 15rem; }
+.footer-brand, footer a:last-of-type { margin-right: auto; }
+footer > span:not(.footer-brand), footer a { color: var(--cream2) !important; opacity: 0.9 !important; text-decoration: none; }
+footer a:hover { opacity: 1 !important; }
+
 @media(max-width:860px){
-  footer { padding-right: 5vw; padding-bottom: 5.5rem; }
+  footer { gap: 0.5rem; padding-right: 5vw; padding-bottom: 5.5rem; }
+  .footer-brand, footer a:last-of-type { margin-right: 0; }
 }
