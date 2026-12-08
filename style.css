@@ -340,7 +340,7 @@ nav { padding: 1.4rem 5vw; transition: background 0.35s, box-shadow 0.35s; }
   color:#F2C4A8; background:rgba(184,92,56,0.18); padding:0.25rem 0.6rem; width:fit-content;
 }
 .perfil-titulo { font-family:var(--serif); font-size:1.55rem; color:var(--cream); margin-bottom:0.75rem; font-weight:400; }
-.perfil-desc { font-size:0.88rem; color:rgba(246,238,224,0.65); line-height:1.8; flex:1; }
+.perfil-desc { font-size:0.88rem; color:rgba(246,238,224,0.65); line-height:1.8; flex:1; text-align: justify; }
 .perfil-link {
   display:inline-flex; align-items:center; gap:0.5rem;
   margin-top:1.75rem; font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase;
